@@ -16,25 +16,25 @@ The following steps are involved in seting up the environment:
  # wget http://15.213.52.100:8080/repos/DevOps/VirtualBox/VirtualBox-5.1-5.1.26_117224_el7-1.x86_64.rpm
 ````
 
-1. Install VirtualBox RPM
+2. Install VirtualBox RPM
 
 ````
  #  yum localinstall VirtualBox-5.1-5.1.26_117224_el7-1.x86_64.rpm -y
 ````
 
-1. Run VirtualBox Configuration
+3. Run VirtualBox Configuration
 
 ````
  # /sbin/vboxconfig
 ````
 
-1. Validate the installation
+4. Validate the installation
 
 ````
  # vboxmanage --version
 ````
 
-1. Set the Path of Virtual Machines
+5. Set the Path of Virtual Machines
 
 ````
  # mkdir -p /home/VirtualMachines
@@ -43,26 +43,22 @@ The following steps are involved in seting up the environment:
 
 ### Install Vagrant
 
-1). Download the Vagrant Installation Kit
-
+1. Download the Vagrant Installation Kit
 ````
  # wget http://15.213.52.100:8080/repos/DevOps/Vagrant/vagrant_2.0.0_x86_64.rpm
 ````
 
-2). Install Vagrant RPM
-
+2. Install Vagrant RPM
 ````
  #  yum localinstall vagrant_2.0.0_x86_64.rpm -y
 ````
 
-3). Validate the installation
-
+3. Validate the installation
 ````
  # vagrant --version
 ````
 
-5). Initialize Vagratnt environment
-
+4. Initialize Vagratnt environment
 ````
  # mkdir -p /home/projects/Vagrant/CentOS
  # cd /home/projects/Vagrant/CentOS
