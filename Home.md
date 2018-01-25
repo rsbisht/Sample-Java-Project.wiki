@@ -1,5 +1,3 @@
-# This is a Sample Wiki Page
-
 ## How to setup the Environment?
 
 The following steps are involved in setting up the environment:
