@@ -122,6 +122,7 @@ The following steps are involved in seting up the environment:
 ````
  # vagrant up --> (All)
  # vagrant up DRAGON_Server_01 -- (Selected VM)
+````
 
 ### Check for running VMs
 
