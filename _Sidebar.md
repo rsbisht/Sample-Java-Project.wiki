@@ -1,1 +1,1 @@
-Page 1
+Sample Side Bar
