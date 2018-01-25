@@ -9,7 +9,6 @@ The following steps are involved in seting up the environment:
 ## Install VirtualBox
 
 1. Download the VirtualBoxInstallation Kit
-
     # wget http://15.213.52.100:8080/repos/DevOps/VirtualBox/VirtualBox-5.1-5.1.26_117224_el7-1.x86_64.rpm
 
 1. Install VirtualBox RPM
