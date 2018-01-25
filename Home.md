@@ -2,7 +2,7 @@
 
 ## How to setup the Environment
 
-The following steps are involved in seting up the environment:
+The following steps are involved in setting up the environment:
 
 1. Install Oracle VirtualBox
 2. Install Vagrant
@@ -11,31 +11,26 @@ The following steps are involved in seting up the environment:
 ### Install VirtualBox
 
 1. Download the VirtualBoxInstallation Kit
-
 ````
  # wget http://15.213.52.100:8080/repos/DevOps/VirtualBox/VirtualBox-5.1-5.1.26_117224_el7-1.x86_64.rpm
 ````
 
 2. Install VirtualBox RPM
-
 ````
  #  yum localinstall VirtualBox-5.1-5.1.26_117224_el7-1.x86_64.rpm -y
 ````
 
 3. Run VirtualBox Configuration
-
 ````
  # /sbin/vboxconfig
 ````
 
 4. Validate the installation
-
 ````
  # vboxmanage --version
 ````
 
 5. Set the Path of Virtual Machines
-
 ````
  # mkdir -p /home/VirtualMachines
  # vboxmanage setproperty machinefolder /home/VirtualMachines
@@ -67,42 +62,36 @@ The following steps are involved in seting up the environment:
 
 ### Installing/Configuring Ansible
 
-1). Create a Yum repo file (Ignore if alrady present)
-
+1. Create a Yum repo file (Ignore if already present)
 ````
  # wget http://15.213.52.100:8080/repos/DevOps/projects/dragon/playbooks/roles/common/files/RHEL_7.4.repo -P /etc/yum.repos.d
 ````
 
-2). Install Ansible
-
+2. Install Ansible
 ````
  # yum install ansible -y
 ````
 
-3). Create a Project directory (example)
-
+3. Create a Project directory (example)
 ````
  # mkdir -p /home/projects/dragon
 ````
 
-4). Download the "dragon-playbooks.tar.gz"
-
+4. Download the **"dragon-playbooks.tar.gz"**
 ````
  # wget http://15.213.52.100:8080/repos/DevOps/projects/dragon/dragon-playbooks.tar.gz -P /home/projects/dragon
 ````
 
-5). Untar the "dragon-playbooks.tar.gz"
-
+5. Untar the **"dragon-playbooks.tar.gz"**
 ````
  # tar -xzvf dragon-playbooks.tar.gz -C /home/projects/dragon
 ````
 
-6). Modify the "Vagrantfile" for No. of CPUs, Memory, Hostname, IP address etc.
+6. Modify the **"Vagrantfile"** for No. of CPUs, Memory, Hostname, IP address etc.
 
-7). Modify the "roles//vars/main.yml" files for software location etc.
+7. Modify the **"roles//vars/main.yml"** files for software location etc.
 
-8). Update the "inventory/hosts" file (Example)
-
+8. Update the **"inventory/hosts"** file (Example)
 ````
  # cat inventory/hosts
 
