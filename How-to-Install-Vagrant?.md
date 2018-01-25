@@ -1,4 +1,4 @@
-### Install Vagrant
+### How to Install Vagrant?
 
 1. Download the Vagrant Installation Kit
 ````
